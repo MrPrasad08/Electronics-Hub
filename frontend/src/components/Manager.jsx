@@ -19,7 +19,7 @@ export default function Manager({
       setRows(Array.isArray(r.data) ? r.data : []);
       setError("");
     } catch (e) {
-      setError("Could not connect to Spring Boot. Check that the backend is running on port 9988.");
+     setError("Could not connect to Spring Boot. Check that the backend is running on port 10000.");
     }
   };
   useEffect(() => {

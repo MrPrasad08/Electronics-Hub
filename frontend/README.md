@@ -32,7 +32,7 @@ frontend/
 3. Run `npm install`.
 4. Run `npm run dev`.
 
-The API base URL defaults to `http://localhost:9988`. To override it, create a `.env` file and set `VITE_API_URL` to your Spring Boot backend URL.
+The API base URL defaults to `http://localhost:10000`. To override it, create a `.env` file and set `VITE_API_URL` to your Spring Boot backend URL.
 
 Demo login:
 - Email: `admin@electrohub.com`
