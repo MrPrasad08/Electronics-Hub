@@ -8,7 +8,10 @@ import com.basicSpring09.electronicCategories.service.CategoriesService;
 
 @RestController
 @RequestMapping("/categories")
-@CrossOrigin(origins = {"http://localhost:5173", "${FRONTEND_URL:http://localhost:5173}"})
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://electronics-hub-alpha.vercel.app"
+	})
 public class CategoriesController {
 	@Autowired
 	private CategoriesService cSer;
