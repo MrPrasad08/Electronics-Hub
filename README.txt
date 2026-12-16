@@ -126,7 +126,7 @@ Frontend URL:
 
 ## 👨‍💻 Developed By
 
-**Your Name**
+**Durga Prasad**
 
 Full Stack Java Developer | React.js | Spring Boot | MySQL
 
